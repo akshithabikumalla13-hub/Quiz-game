@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- START SCREEN -->
+<div id="startScreen" class="start-screen">
+    <h1>🎯 Welcome to Quiz Game</h1>
+    <p>Test your knowledge and score high!</p>
+    <button onclick="startQuiz()">Start Quiz</button>
+</div>
+
+<!-- QUIZ -->
+<div class="quiz-container hide">
+    <h2 id="question"></h2>
+    <div id="answers"></div>
+    <button id="nextBtn">Next</button>
+</div>
+
+<!-- RESULT -->
+<div id="result" class="hide">
+    <h2>Your Score: <span id="score"></span></h2>
+
+    <h3>How was the quiz? 😊</h3>
+    
+    <div id="rating">
+        <span onclick="rate(1)">⭐</span>
+        <span onclick="rate(2)">⭐</span>
+        <span onclick="rate(3)">⭐</span>
+        <span onclick="rate(4)">⭐</span>
+        <span onclick="rate(5)">⭐</span>
+    </div>
+
+    <p id="feedbackMsg"></p>
+
+    <button onclick="restart()">Play Again</button>
+</div>>
+<div id="result" class="hide">
+    <h2>Your Score: <span id="score"></span></h2>
+
+    <h3>How was the quiz? 😊</h3>
+    
+    <div id="rating">
+        <span onclick="rate(1)">⭐</span>
+        <span onclick="rate(2)">⭐</span>
+        <span onclick="rate(3)">⭐</span>
+        <span onclick="rate(4)">⭐</span>
+        <span onclick="rate(5)">⭐</span>
+    </div>
+
+    <p id="feedbackMsg"></p>
+
+    <button onclick="restart()">Play Again</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
